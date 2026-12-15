@@ -1,0 +1,103 @@
+{
+  "name": "E18X_Vespera_Ultra",
+  "brand": "FSEC",
+  "description": "<b>[Next-Gen Experimental Development Mule | E18X_Vespera_Ultra]</b><br>Based on E18_Vespera 107C with identical 1580 mm wheelbase, 1250/1230 mm tracks, and unchanged EMRAX 228 motor torque/power (220.8 Nm shaft / 72 kW wheel).<br>Next-gen FSEC target package: 195 kg proven ultra-light 4130 tubular spaceframe full-aero layout (260 kg w/ driver, 264 mm CG), 4.00:1 FSEC helical reduction, asymmetric Drexler LSD (44/8%), next-gen 3D kinematics (RC 33/48 mm, -49 deg/m camber gain, 5.8 deg caster > 5.5 deg KPI, 75.6% pro-Ackermann, anti-dive/anti-squat), decoupled 29/34 N/mm wheel rates + dual blade ARBs (24k/4k), high-efficiency Venturi aero (CL*A=4.60, CD*A=1.48, L/D=3.11), and Calspan TTC Hoosier 43075 R20 on 10x8J carbon rims.<br><br><b>[版权与免责声明 / Notice]</b> 严禁外传、严禁二次分发、严禁商用、禁止修改或拆包逆向。本模组仅供车队内部下一代赛车仿真研发与测试使用。",
+  "tags": [
+    "race",
+    "single seater",
+    "electric",
+    "Formula Student",
+    "RWD",
+    "China"
+  ],
+  "class": "race",
+  "specs": {
+    "bhp": "96.6 bhp",
+    "torque": "221 Nm",
+    "weight": "195 kg",
+    "topspeed": "125 km/h (4.00:1 FSEC)",
+    "acceleration": "3.80 s (0-75m)",
+    "pwratio": "2.02 kg/hp"
+  },
+  "torqueCurve": [
+    [
+      0,
+      198
+    ],
+    [
+      1000,
+      221
+    ],
+    [
+      2000,
+      221
+    ],
+    [
+      3000,
+      221
+    ],
+    [
+      3114,
+      221
+    ],
+    [
+      4000,
+      172
+    ],
+    [
+      5000,
+      138
+    ],
+    [
+      6000,
+      115
+    ],
+    [
+      6500,
+      106
+    ]
+  ],
+  "powerCurve": [
+    [
+      0,
+      0
+    ],
+    [
+      1000,
+      31
+    ],
+    [
+      2000,
+      62
+    ],
+    [
+      3000,
+      93
+    ],
+    [
+      3114,
+      97
+    ],
+    [
+      4000,
+      97
+    ],
+    [
+      5000,
+      97
+    ],
+    [
+      6000,
+      97
+    ],
+    [
+      6500,
+      97
+    ]
+  ],
+  "range": 0,
+  "country": "China",
+  "author": "UNNC Speeduck | E18X_Vespera_Ultra Next-Gen R&D (严禁外传/商用)",
+  "version": "0.10.7X-Ultra",
+  "year": 2026
+}
