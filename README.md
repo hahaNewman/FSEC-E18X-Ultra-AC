@@ -28,8 +28,8 @@
 
 | 模组包 | 文件名 | 版本 | 大小 | 下载 |
 | :--- | :--- | :--- | :--- | :--- |
-| **最新赛车模组** | `E18X_Vespera_Ultra_CM.zip` | `0.10.7X-Ultra` | ~131.3 MB | [前往 Releases 下载](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC/releases/latest) |
-| **最新赛道模组** | `FSEC_Luogang_2026_v6_6_Slalom16_CM.zip` | `v6.6 Slalom 16` | ~238.6 MB | [前往 Releases 下载](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC/releases/latest) |
+| **最新赛车模组** | `E18X_Vespera_Ultra_CM.zip` | `0.10.7X-Ultra` | ~131.3 MB | [直接下载 ZIP](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC/releases/download/v0.10.7X-Ultra/E18X_Vespera_Ultra_CM.zip) |
+| **最新赛道模组** | `FSEC_Luogang_2026_v6_6_Slalom16_CM.zip` | `v6.6 Slalom 16` | ~238.6 MB | [直接下载 ZIP](https://github.com/hahaNewman/FSEC-E18X-Ultra-AC/releases/download/v0.10.7X-Ultra/FSEC_Luogang_2026_v6_6_Slalom16_CM.zip) |
 
 > **开源说明**：车包压缩包内部保留了早期内部测试阶段的原始 `00_版权声明与免责条款_LICENSE.txt` 文件（为保持原包校验一致未做二次重打包）。本项目现由作者在本仓库以 **MIT License** 正式开源发布，欢迎 Formula Student 车队与 Assetto Corsa 玩家下载体验、学习与交流。赛道底层场景资源保留原作者署名（详见[致谢](#致谢与许可--credits--license)）。
 
