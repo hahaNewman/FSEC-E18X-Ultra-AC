@@ -29,6 +29,12 @@ All notable changes to **UNNC Speeduck · E18X Vespera Ultra** for Assetto Corsa
 - Rebuilt the synthesizer to follow true EMRAX 228 shaft RPM across any selected final drive ratio (`0 → 180+ km/h` strictly monotonic pitch rise).
 - Upgraded to a **5-layer EV sound engine**: low-frequency helical gear housing rumble tapers smoothly above `95 km/h` while a new upper-harmonic PMSM high-RPM whine layer (`whine_hi`) crescendos and dominates at high speed (`100–175 km/h`).
 
+### Tyre Model Alignment (HUR 2023C TTC) / 轮胎物理模型对齐（湖南大学 HUR 2023C）
+- Unified tyre physics verbatim with Hunan University FSEC (**`hur_hur2023c`**):
+  - **Dual Selectable Compounds**: **`Hoosier 43075 R20`** (default) + **`Hoosier 43075 LC0`**.
+  - **Matched Parameters & LUTs**: `DY0 = 1.7804`, `DX0 = 1.6544`, `FZ0 = 667 N`, `PRESSURE_STATIC = 6 psi`, `PRESSURE_IDEAL = 8 psi`, and all 10 TTC/thermal/wear/camber LUTs (`DCamber_*`, `DX_Curve_*`, `DY_Curve_*`, `*_perfcurve`, `*_wearcurve`).
+  - **Setup Pressure Range**: Updated `setup.ini` `PRESSURE_LF/RF/LR/RR` to **`5–16 psi`**.
+
 ### High-Output Front-Wing Lighting & Live 4-Color Switching / 前翼高亮度照明与四色实时切换
 - Upgraded the left & right front-wing side lamps (`[LIGHT_HEADLIGHT_1]`, `MIRROR=0.668`) from dim `2.1 m` accent LEDs to full **high-output auxiliary headlights** (`135 m` range, `48` intensity, `74°` spot + `128°` wide foreground fill) paired with the center main headlight (`158 m / 54`).
 - Added **`extension/e18_lights.lua`** using CSP's native **`ac.accessCarLight('LIGHT_HEADLIGHTS')` & `ac.accessCarLight('LIGHT_HEADLIGHT_1')`** API + `SceneReference:setMaterialProperty('ksEmissive', ...)` with neutral smoked lens diffuse texture (eliminating `E18GlassBlue` color tinting).

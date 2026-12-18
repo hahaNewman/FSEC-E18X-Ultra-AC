@@ -62,9 +62,9 @@ Because the full Content Manager package exceeds GitHub's 100 MB single-file Git
    - Front/rear roll centers converged to `33.2 mm` / `47.8 mm` with camber gain of `-49.4` / `-47.1 deg/m`.
    - Caster `5.80°` > KPI `5.50°` for negative camber gain under steering, `75.6%` pro-Ackermann, ~`18%` anti-dive / ~`16%` anti-squat, and `< 0.05°` bump steer across full travel.
    - Wheel rates `29 / 34 N/mm` (`~3.25 Hz` ride frequency) paired with dual-blade adjustable ARBs (`24,000 / 4,000 N/m`) and full in-game Setup tuning for **Spring Preload (`5–32 mm`)**, **Camber (`-4.5° ~ +0.5°`)**, **Toe (`-15 ~ +15`)**, dampers, and tire pressures.
-4. **High-Efficiency Venturi Aero & Hoosier R20 Tires**
+4. **High-Efficiency Venturi Aero & HUR 2023C Hoosier R20 / LC0 Tires**
    - Ride-height-sensitive Venturi undertray with `45.5%` front downforce balance: `CL·A = 4.60 m²`, `CD·A = 1.48 m²` (`L/D = 3.11`; squat `CD·A = 1.539 m²` at high speed).
-   - Calspan TTC **Hoosier 43075 16.0x7.5-10 R20** super-soft compound on `10x8J` carbon rims (`DY0 = 1.80`, `DX0 = 1.75`, `38–74°C` rapid warm-up window).
+   - Unified with Hunan University FSEC (**`hur_hur2023c`**) TTC tyre model: selectable **`Hoosier 43075 R20`** (default) & **`Hoosier 43075 LC0`** compounds (`DY0 = 1.7804`, `DX0 = 1.6544`, `FZ0 = 667 N`, `6 / 8 psi` static/ideal, `5–16 psi` Setup range, and full 10-LUT TTC thermal/wear/camber curves).
 5. **Full-Speed EV Whine, 4-Color High-Output Headlights & CSP Scripting**
    - **5-layer full-speed EV audio** (`0–180+ km/h` continuous pitch tracking across any gear ratio, tapering low rumble above `95 km/h` so high-RPM PMSM electric whine dominates at speed).
    - **High-output front-wing illumination + live 4-color switcher** (`L` key toggles Center Main + Dual Side Headlights ON/OFF; **`Extra A`** = GT3 Yellow Fog `2800K`, **`Extra B`** = Ice Blue `10000K`, **`Extra C`** = Racing Green, all OFF = Normal White `6000K`).
