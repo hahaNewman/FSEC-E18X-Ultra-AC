@@ -7,11 +7,11 @@ All notable changes to **UNNC Speeduck · E18X Vespera Ultra** for Assetto Corsa
 ## [`v0.10.7X-Ultra-124kW`] — 2026-12-18
 
 ### Powertrain & Top-Speed Calibration / 动力系统与真实极速标定
-- **4-Stage In-Game Power Map (`Setup → GENERIC → Power Map`)**:
-  - **Mode 0 (`40 kW`)**: `220.8 N·m` peak torque, `~35.5–35.9 kW` wheel power after drivetrain losses.
-  - **Mode 1 (`60 kW`)**: `220.8 N·m` peak torque, `~53.3–53.8 kW` wheel power after drivetrain losses.
-  - **Mode 2 (`80 kW` FSEC Rules)**: `220.8 N·m` peak torque, `72.0 kW` wheel power (`80 kW` DC competition limit).
-  - **Mode 3 (`124 kW` Unrestricted EMRAX 228 — Default)**: `220.8 N·m` sustained up to `~4,800 rpm`, delivering **`110.1–110.4 kW` (`149 whp`)** at the wheels after speed-dependent drivetrain efficiency (`90.2% → 88.8%` accounting for inverter/motor loss + helical gear oil-churning & bearing windage at high RPM).
+- **4-Stage In-Game Power Map (`Setup → ELECTRONICS → MGU-K Delivery`, also live-switchable on-track via MGU-K hotkey)**:
+  - **`40kW`**: `220.8 N·m` peak torque, `~35.5–35.9 kW` wheel power after drivetrain losses.
+  - **`60kW`**: `220.8 N·m` peak torque, `~53.3–53.8 kW` wheel power after drivetrain losses.
+  - **`80kW`** (FSEC Rules): `220.8 N·m` peak torque, `72.0 kW` wheel power (`80 kW` DC competition limit).
+  - **`124kW`** (Unrestricted EMRAX 228 — Default): `220.8 N·m` sustained up to `~4,800 rpm`, delivering **`110.1–110.4 kW` (`149 whp`)** at the wheels after speed-dependent drivetrain efficiency (`90.2% → 88.8%` accounting for inverter/motor loss + helical gear oil-churning & bearing windage at high RPM).
 - **Real Aero / Rolling-Drag Top Speed & Selectable Final Drive (`Setup → GEARS → Final Gear Ratio`)**:
   - Recalibrated high-speed equilibrium including ride-height-compressed Venturi aero drag (`CL·A = 4.60 m²`, effective squat `CD·A = 1.539 m²`) and downforce-loaded Hoosier R20 rolling resistance (`Fz ≈ 9,050 N`), yielding a realistic **`172 km/h`** drag-limited top speed at `~6,352 rpm`.
   - Default final drive updated from `4.000:1` to **`2.833:1` (`51/18`, `175.7 km/h` @ `6,500 rpm`)** for optimal match to `124 kW` equilibrium without over-gearing.

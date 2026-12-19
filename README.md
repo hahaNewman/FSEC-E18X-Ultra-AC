@@ -54,7 +54,7 @@ Because the full Content Manager package exceeds GitHub's 100 MB single-file Git
    - Preserves the `1,580 mm` wheelbase and `1,250 / 1,230 mm` front/rear tracks.
    - 4130 tubular spaceframe full-aero layout with curb weight reduced to **`195 kg`** (`260 kg` with 65 kg driver), CG height lowered to **`264 mm`**, and unsprung mass reduced to `6.8 kg` (front) / `7.4 kg` (rear) per corner.
 2. **EMRAX 228 4-Stage Power Map (`40 / 60 / 80 / 124 kW`) & Selectable Final Drive**
-   - Selectable in-game via `Setup → GENERIC → Power Map`: **`40 kW` / `60 kW` / `80 kW` FSEC Rules (`72 kW` wheel) / `124 kW` Unrestricted (`~110.4 kW` wheel / `149 whp`)**, with realistic speed-dependent drivetrain efficiency (`90.2% → 88.8%`).
+   - Selectable in-game via **`Setup → ELECTRONICS → MGU-K Delivery`** (and live-switchable on-track via MGU-K hotkey): **`40kW` / `60kW` / `80kW` FSEC Rules (`72 kW` wheel) / `124kW` Unrestricted (`~110.4 kW` wheel / `149 whp`)**, with realistic speed-dependent drivetrain efficiency (`90.2% → 88.8%`).
    - Default final drive calibrated to **`2.833:1` (`51/18`)**, achieving a realistic **`172 km/h`** aero & downforce-loaded rolling-resistance equilibrium top speed (`175.7 km/h` geared @ `6,500 rpm`).
    - 4 selectable final drive ratios in `Setup → GEARS`: **`2.83 / 3.16 / 3.56 / 4.00`** for both high-speed circuits and tight FSEC autocross tracks.
    - Asymmetric Drexler LSD with full `0–100%` Power/Coast & `0–60 N·m` Preload Setup adjustability.
