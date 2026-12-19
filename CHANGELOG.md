@@ -28,6 +28,7 @@ All notable changes to **UNNC Speeduck · E18X Vespera Ultra** for Assetto Corsa
 - Fixed the legacy `4.000:1` axle-RPM clamp in `extension/e18_drive.lua` that previously froze pitch above `~100–120 km/h`.
 - Rebuilt the synthesizer to follow true EMRAX 228 shaft RPM across any selected final drive ratio (`0 → 180+ km/h` strictly monotonic pitch rise).
 - Upgraded to a **5-layer EV sound engine**: low-frequency helical gear housing rumble tapers smoothly above `95 km/h` while a new upper-harmonic PMSM high-RPM whine layer (`whine_hi`) crescendos and dominates at high speed (`100–175 km/h`).
+- **3D Spatial Soundfield & Replay Audio Fix**: Linked all 3D audio emitters directly to the car transform & velocity (`v:linkTo(car.index)`, `useOcclusion=true`), added realistic outdoor distance rolloff + far-field silence cutoff (`155 m`) + distance-driven FMOD `LowPass` air-absorption filtering (`18 kHz → 700 Hz`), rebuilt throttle-load dynamics (~`16 dB` lift-off contrast instead of flat coast screaming), and added replay-safe hybrid throttle tracking + pause/slow-mo handling (`sim.replayPlaybackRate`).
 
 ### Tyre Model Alignment (HUR 2023C TTC) / 轮胎物理模型对齐（湖南大学 HUR 2023C）
 - Unified tyre physics verbatim with Hunan University FSEC (**`hur_hur2023c`**):
