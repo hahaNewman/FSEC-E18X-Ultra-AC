@@ -24,11 +24,9 @@ All notable changes to **UNNC Speeduck · E18X Vespera Ultra** for Assetto Corsa
   - Enabled 4-corner toe adjustment `TOE_OUT_LF/RF/LR/RR` (`-15 ~ +15`, `SHOW_CLICKS=0`), kinematically verified finite across full steering lock.
 - **Drexler LSD (`DRIVETRAIN`)**: Full `0–100%` `Power` & `Coast` lock ranges (`2%` step) and `0–60 N·m` `Preload` (`1 N·m` step).
 
-### Full-Speed EV Sound Upgrade / 全速段变频电机声浪
-- Fixed the legacy `4.000:1` axle-RPM clamp in `extension/e18_drive.lua` that previously froze pitch above `~100–120 km/h`.
-- Rebuilt the synthesizer to follow true EMRAX 228 shaft RPM across any selected final drive ratio (`0 → 180+ km/h` strictly monotonic pitch rise).
-- Upgraded to a **5-layer EV sound engine**: low-frequency helical gear housing rumble tapers smoothly above `95 km/h` while a new upper-harmonic PMSM high-RPM whine layer (`whine_hi`) crescendos and dominates at high speed (`100–175 km/h`).
-- **3D Spatial Soundfield & Replay Audio Fix**: Linked all 3D audio emitters directly to the car transform & velocity (`v:linkTo(car.index)`, `useOcclusion=true`), added realistic outdoor distance rolloff + far-field silence cutoff (`155 m`) + distance-driven FMOD `LowPass` air-absorption filtering (`18 kHz → 700 Hz`), rebuilt throttle-load dynamics (~`16 dB` lift-off contrast instead of flat coast screaming), and added replay-safe hybrid throttle tracking + pause/slow-mo handling (`sim.replayPlaybackRate`).
+### Native FMOD EV Soundbank (DRE25 `-1 Octave`) / 原生 FMOD 大声场电驱动声浪（DRE25 降 8 度）
+- Adopted the complete **DRE25 native FMOD soundbank** (`sfx/fsec_e18x_ultra.bank`, `GUIDs.txt`, and `data/sounds.ini`) for full native Assetto Corsa 3D spatial soundfield, distance attenuation, Doppler, occlusion, and replay throttle modulation (removed legacy custom Lua WAV synthesizer layers).
+- Added lightweight **`extension/e18_drive.lua`** using CSP's native **`ac.CarAudioTweak.setPitch(..., 0.5)`** (`-12 semitones` / `-1 octave`) across motor & drivetrain FMOD events (`EngineExt`, `EngineInt`, `Transmission`, `GearExt`, `GearInt`, `Turbo`, `Limiter`) and **`setParameterTransform(..., 'rpms', ...)`** mapping EMRAX 228's `0–6,500 rpm` (`<= 120 rpm` dead-silent idle) onto DRE25's `0–21,000 rpm` FMOD timeline.
 
 ### Tyre Model Alignment (HUR 2023C TTC) / 轮胎物理模型对齐（湖南大学 HUR 2023C）
 - Unified tyre physics verbatim with Hunan University FSEC (**`hur_hur2023c`**):

@@ -65,8 +65,8 @@ Because the full Content Manager package exceeds GitHub's 100 MB single-file Git
 4. **High-Efficiency Venturi Aero & HUR 2023C Hoosier R20 / LC0 Tires**
    - Ride-height-sensitive Venturi undertray with `45.5%` front downforce balance: `CL·A = 4.60 m²`, `CD·A = 1.48 m²` (`L/D = 3.11`; squat `CD·A = 1.539 m²` at high speed).
    - Unified with Hunan University FSEC (**`hur_hur2023c`**) TTC tyre model: selectable **`Hoosier 43075 R20`** (default) & **`Hoosier 43075 LC0`** compounds (`DY0 = 1.7804`, `DX0 = 1.6544`, `FZ0 = 667 N`, `6 / 8 psi` static/ideal, `5–16 psi` Setup range, and full 10-LUT TTC thermal/wear/camber curves).
-5. **Full-Speed EV Whine, 4-Color High-Output Headlights & CSP Scripting**
-   - **5-layer full-speed EV audio** (`0–180+ km/h` continuous pitch tracking across any gear ratio, tapering low rumble above `95 km/h` so high-RPM PMSM electric whine dominates at speed).
+5. **Native FMOD EV Soundbank (`-1 Octave`), 4-Color High-Output Headlights & CSP Scripting**
+   - **Native FMOD 3D spatial EV sound** based on the DRE25 FMOD soundbank pitched down 1 octave (`0.5×` via CSP `ac.CarAudioTweak`) with EMRAX 228 `0–6,500 rpm` mapped smoothly across the full FMOD timeline (`0–21,000 rpm`), delivering authentic distance attenuation, Doppler, and replay throttle response.
    - **High-output front-wing illumination + live 4-color switcher** (`L` key toggles Center Main + Dual Side Headlights ON/OFF; **`Extra A`** = GT3 Yellow Fog `2800K`, **`Extra B`** = Ice Blue `10000K`, **`Extra C`** = Racing Green, all OFF = Normal White `6000K`).
    - Live steering-wheel digital dash, 5 Hz red / steady green daylight-calibrated roll-hoop TSAL strobe, and 75 m acceleration/braking telemetry logging.
 
